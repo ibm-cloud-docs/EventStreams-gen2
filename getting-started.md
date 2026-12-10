@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-10"
 
 keywords: getting started
 
@@ -30,7 +30,7 @@ Follow these steps to complete the getting started tutorial:
 1. [Step 5: Produce and consume data](/docs/EventStreams-gen2?topic=EventStreams-gen2-getting-started&interface=ui#produce_data_ui)
 1. [Step 6: Connect {{site.data.keyword.monitoringshort}}](/docs/EventStreams-gen2?topic=EventStreams-gen2-getting-started&interface=ui#connect_monitoring_ui)
 1. [Step 7: Connect Activity Tracker](/docs/EventStreams-gen2?topic=EventStreams-gen2-getting-started&interface=ui#activity_tracker_ui)
-1. [Step 8: (Optional) Use Kafka Connect or ksqlDB](#kafka_connect_ksql)
+1. [Step 8: (Optional) Use Kafka Connect or ksqlDB](#kafka_ksql)
 1. [Step 9: Get help](#getting_help)
 
 ## Before you begin
@@ -155,7 +155,7 @@ For more information about events specific to {{site.data.keyword.messagehub}}, 
 Events follow the Cloud Auditing Data Federation (CADF) standard.
 
 ## Step 8: (Optional) Use Kafka Connect or ksqlDB
-{: #kafka_connect_ksql}
+{: #kafka_ksql}
 
 ### Kafka Connect
 {: #kafka_connect}

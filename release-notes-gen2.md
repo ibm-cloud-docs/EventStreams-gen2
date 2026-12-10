@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-10"
 
 keywords: gen 2
 
@@ -20,6 +20,13 @@ content-type: release-note
 
 Stay up-to-date with the latest updates, enhancements, and new features for {{site.data.keyword.messagehub}} Gen 2, grouped by month and year.
 {: shortdesc}
+
+## 10 December 2026
+{: #EventStreams-gen2-10dec2026}
+{: release-note}
+
+More regions available for {{site.data.keyword.messagehub}} Gen 1 to Gen 2 migration
+:  Migration from Gen 1 (Classic) to Gen 2 (VPC) is now available in the Sydney (`au-syd`), Osaka (`jp-osa`), Tokyo (`jp-tok`), Toronto (`ca-tor`), Madrid (`eu-es`), and London (`eu-gb`) regions, in addition to Washington (`us-east`), Dallas (`us-south`), and São Paulo (`br-sao`), for {{site.data.keyword.messagehub}}. For more information, see [Migrating {{site.data.keyword.messagehub}} from Gen 1 to Gen 2](/docs/EventStreams-gen2?topic=EventStreams-gen2-migrating-event-streams-gen1-to-gen2).
 
 ## 5 November 2026
 {: #EventStreams-gen2-05nov2026}

@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-10"
 
-keywords: data portability, data management, operations, compliance, disaster recovery, data ownership, responsibilities, ibm cloud event streams, data export
+keywords: data portability, data management, operations, compliance, disaster recovery, data ownership, responsibilities, ibm cloud event streams, data export, cloud data migration
 
 subcollection: EventStreams-gen2
 
@@ -12,7 +12,7 @@ subcollection: EventStreams-gen2
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Exporting data from {{site.data.keyword.cloud_notm}} {{site.data.keyword.messagehub}}: guide data portability
+# Exporting data from {{site.data.keyword.cloud_notm}} {{site.data.keyword.messagehub}}: data portability
 {: #data-portability}
 
 [Gen 2]{: tag-purple}
